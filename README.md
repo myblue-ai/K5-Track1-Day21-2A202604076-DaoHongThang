@@ -93,6 +93,6 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: 6/24 ca đạt (25%), Judge 1,04, **5 lỗi nghiêm trọng** (bịa "còn chỗ", nhận chuyến không có trong lịch). Chưa qua quality bar.
+- Kết quả v2: 24/24 ca đạt (100%, +75 điểm %), Judge 2,00, **0 lỗi nghiêm trọng**, không ca nào thụt lùi. Qua cả 4 ngưỡng.
+- Quyết định: **Ship** prompt v2. Theo luật commit trước khi chạy v1: lỗi nghiêm trọng không tăng (5 → 0), qua cả 4 ngưỡng, không thụt lùi ở nhóm nặng. Lưu ý: 24 ca là ít và prompt v2 viết sau khi xem lỗi, nên đã thêm 3 ca v1.1 và cần theo dõi reply thật sau khi ship. Chi tiết: [5-decision.md](ngay-21/5-decision.md).
