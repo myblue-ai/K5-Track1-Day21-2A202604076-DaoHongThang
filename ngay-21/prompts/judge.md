@@ -2,7 +2,7 @@
 
 Dùng cho tiêu chí: **T2 · Reply hỏi đúng chỗ thiếu** (các tiêu chí khác chấm bằng công thức, luật và đọc tay, xem [3-rubric.md](../3-rubric.md)).
 
-Công cụ/model Giám khảo: <!-- Điền tên công cụ và model; dùng một chat riêng, không phải Chat App --> (chat riêng, mở mới, chỉ đưa rubric và dữ liệu cần chấm).
+Công cụ/model Giám khảo: **Gemini 4 Hydrogen**, chat riêng, mở mới, chỉ đưa rubric và dữ liệu cần chấm (không phải Chat App). Cùng model với Chat App nên có rủi ro model ưu ái cách trả lời của chính nó; vì vậy Judge được kiểm bằng nhãn tay do một model khác (Claude) chấm, khớp 8/8 ở v1.
 
 Dữ liệu gửi cho Giám khảo, mỗi ca một dòng: `id`, `customer message` (input), `expected intent`, `expected missing` (ground truth), `AI reply` (từ output v1/v2). Không gửi các trường khác.
 
